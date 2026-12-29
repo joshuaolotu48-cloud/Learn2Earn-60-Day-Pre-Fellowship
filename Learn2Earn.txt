@@ -1,0 +1,20 @@
+#Day 1 ::: What is a Program:::
+Practise
+Write eight precise steps for making a cup of tea or completing campus check-in. Ask someone to follow them literally and identify missing instructions.
+
+1. get a clean cup with a hot tea, without sugar
+2. get a clean cup with 3 sachet of milo and 3 milk and water and stir it together with hot water, serve it after you stir it very well.
+3. put water on fire, get a clean cup and add two milo with three milk, stir it together with small cold water. then add the hot water and stir it again, serve with a new cup.
+4. rinse a cup and boil hot water on fire, the cup of tea is for me only, add a sachet of milk and milo with a one cube of sugar, stir it together and serve it.
+5. miss milk and milo with boiled water, stir it; serve it.
+6. give me a hot tea without no sugar but only bread
+7. get a clean cup and pour milk with cold water, stir it together before adding hot water then sugar and stir again before serving it.
+8. boil water for the tea, mix it together and and stir before serving with the yam only
+
+
+#Day 2 ::: Inputs, Outputs and Rules:::
+
+#Day 3 ::: Sequencing and Pseudocode :::
+
+
+#Day 4 ::: Sequencing and Pseudocode :::
